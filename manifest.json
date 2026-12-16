@@ -1,13 +1,11 @@
 {
-  "name": "Contas da Casa",
-  "short_name": "Contas Casa",
-  "description": "Controle e divisão mensal de contas da casa com histórico.",
-  "start_url": "./",
+  "name": "Senha do Dia",
+  "short_name": "Senha Dia",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#0b1120",
-  "theme_color": "#0f172a",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
   "icons": [
     {
       "src": "./icon.svg",
